@@ -17,8 +17,7 @@
 
 1.  **克隆仓库**:
     ```bash
-    git clone https://github.com/your-username/ai-quant-simple.git
-    cd ai-quant-simple
+    git clone [https://github.com/your-username/ai-quant-simple.git](https://github.com/iihhhll1010/ai-quant-simple.git)
     ```
 
 2.  **创建并激活虚拟环境**:
